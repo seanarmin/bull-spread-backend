@@ -1,0 +1,15 @@
+{
+  "version": 2
+}
+```
+
+4. Click **"Commit new file"**
+
+---
+
+**Your repository should now look like this:**
+```
+bull-spread-backend/
+├── api/
+│   └── tradier.js
+└── vercel.json
